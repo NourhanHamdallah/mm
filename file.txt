@@ -1,0 +1,9 @@
+
+git inti
+git add .
+git commit -m"https://github.com/NourhanHamdallah/mm.git"
+
+git remote add origin https://github.com/NourhanHamdallah/mm.git
+
+git branch -M main
+git push -u origin main
